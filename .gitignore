@@ -1,0 +1,42 @@
+# dependencies
+node_modules
+
+# testing
+coverage
+test-results/
+playwright-report/
+blob-report/
+
+# next.js
+.next/
+out/
+
+# production
+build
+dist
+
+# turbo
+.turbo
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+.pnpm-debug.log*
+
+# env files (.env.example may be committed later; keep the `!` line last)
+.env
+.env.*
+!.env.example
+
+# OAuth client secrets downloaded from a provider console
+client_secret*.json
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts

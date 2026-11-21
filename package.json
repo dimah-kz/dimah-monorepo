@@ -1,0 +1,59 @@
+{
+  "name": "dimah-monorepo",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Empty pnpm + Turborepo workspace. Shared TypeScript, ESLint, Vitest and CI — add any app or library when you are ready.",
+  "keywords": [
+    "monorepo",
+    "turborepo",
+    "pnpm",
+    "typescript",
+    "eslint",
+    "vitest",
+    "nextjs",
+    "github-template"
+  ],
+  "homepage": "https://github.com/dimah-kz/dimah-monorepo",
+  "bugs": "https://github.com/dimah-kz/dimah-monorepo/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dimah-kz/dimah-monorepo.git"
+  },
+  "license": "MIT",
+  "author": "dimah-kz (https://github.com/dimah-kz)",
+  "type": "module",
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "docs:check": "node scripts/check-docs.mjs",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "turbo lint && eslint scripts vitest.config.mts eslint.config.js",
+    "new": "node scripts/new.mjs",
+    "test": "turbo test",
+    "test:coverage": "vitest run --coverage",
+    "test:scripts": "node --test scripts/new.test.mjs",
+    "test:watch": "vitest",
+    "typecheck": "turbo typecheck"
+  },
+  "devDependencies": {
+    "@repo/eslint-config": "workspace:*",
+    "@repo/typescript-config": "workspace:*",
+    "@types/node": "catalog:",
+    "@vitest/coverage-v8": "^5.1.1",
+    "eslint": "catalog:",
+    "globals": "catalog:",
+    "jsdom": "catalog:",
+    "prettier": "catalog:",
+    "prettier-plugin-packagejson": "catalog:",
+    "turbo": "catalog:",
+    "typescript": "catalog:",
+    "vite": "catalog:",
+    "vitest": "catalog:"
+  },
+  "packageManager": "pnpm@12.21.0",
+  "engines": {
+    "node": ">=22.12",
+    "pnpm": ">=12"
+  }
+}

@@ -1,0 +1,13 @@
+---
+description: Workspace, packages, dependencies — open architecture.md
+globs: package.json,**/package.json,pnpm-workspace.yaml,turbo.json,**/tsconfig.json,**/next.config.ts
+alwaysApply: false
+---
+
+# Architecture
+
+- Dependencies point apps → packages. A package never imports an app.
+- A dependency used by two or more packages goes in the `catalog` of `pnpm-workspace.yaml` (`catalog:`).
+- Add a member with `pnpm new package <name>` or `pnpm new app <name>`. Change `scripts/new.mjs` when that shape should change.
+
+Guide: [docs/agents/architecture.md](docs/agents/architecture.md)

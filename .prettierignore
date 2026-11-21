@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.next/
+out/
+build/
+.turbo/
+coverage/
+test-results/
+playwright-report/
+blob-report/
+.pnpm-store/
+pnpm-lock.yaml
+next-env.d.ts

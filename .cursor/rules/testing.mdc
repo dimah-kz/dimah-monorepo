@@ -1,0 +1,13 @@
+---
+description: Vitest layout and commands — open testing.md
+globs: "**/*.test.ts,**/*.test.tsx,**/vitest.config.ts,vitest.config.mts"
+alwaysApply: false
+---
+
+# Testing
+
+- `*.test.ts` (Node) / `*.test.tsx` (jsdom) beside the code under `src/`; import from `vitest`; no globals.
+- `nodeConfig()` for server code. `reactConfig({ name })` when a package renders React; `name` is unique in the workspace.
+- `pnpm test` runs package scripts through Turborepo. `pnpm test:scripts` covers `scripts/new.mjs`.
+
+Guide: [docs/agents/testing.md](docs/agents/testing.md)

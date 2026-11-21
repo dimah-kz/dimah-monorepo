@@ -1,0 +1,53 @@
+name: Bug report
+description: Something in the workspace does not work as documented.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Security issues go to a private advisory instead — see SECURITY.md.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Creating an app or a package
+        - ESLint, TypeScript or Vitest
+        - Turborepo or pnpm
+        - CI
+        - Docs and agent guides
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce
+      description: Steps from a fresh clone, or a link to a repository that shows it.
+      placeholder: |
+        1. pnpm install
+        2. …
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or errors
+      description: Command output or CI log. Remove secrets.
+      render: shell
+  - type: input
+    id: commit
+    attributes:
+      label: Commit
+      description: "`git rev-parse --short HEAD` in your copy."
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: Node 24, pnpm 12, Windows 11

@@ -1,0 +1,3 @@
+# GitHub adds a "Report a security vulnerability" link here on its own,
+# pointing at SECURITY.md and private vulnerability reporting.
+blank_issues_enabled: false
